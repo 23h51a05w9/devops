@@ -1,0 +1,17 @@
+{
+"name": "simple-js-selenium-project",
+"version": "1.0.0",
+"description": "A tiny web page + Selenium (JavaScript) test",
+"main": "server.js",
+"scripts": {
+"start": "node server.js",
+"test": "node test/test_counter.js"
+},
+"dependencies": {
+"express": "^4.18.2",
+"chromedriver": "^116.0.0"
+},
+"devDependencies": {
+"selenium-webdriver": "^4.11.0"
+}
+}
